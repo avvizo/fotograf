@@ -3,67 +3,50 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Jan Kowalski - Fotografia</title>
+    <title>Bartosz Słomski - Fotografia</title>
     <link rel="stylesheet" href="css/style.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
 </head>
 <body>
 
     <nav id="navbar">
         <div class="nav-container">
-            <a href="#hero" class="nav-logo">JK<span>Foto</span></a>
+            <a href="#hero" class="nav-logo">Bartosz Słomski</a>
             <ul class="nav-links">
                 <li><a href="#hero">Start</a></li>
-                <li><a href="#offer">Oferta</a></li>
+                <li><a href="#oferta">Oferta</a></li>
                 <li><a href="#portfolio">Portfolio</a></li>
-                <li><a href="#contact">Kontakt</a></li>
+                <li><a href="#kontakt">Kontakt</a></li>
             </ul>
         </div>
     </nav>
 
     <header id="hero">
-        <div class="hero-overlay"></div>
         <div class="hero-content">
-            <h1>Łapię chwile, które zostają na zawsze</h1>
-            <p>Fotografia ślubna, portretowa i okolicznościowa</p>
-            <a href="#offer" class="btn-primary">Poznaj moją ofertę</a>
-        </div>
-        <div class="hero-scroll-indicator">
-            <span>Przewiń w dół</span>
-            <div class="scroll-arrow"></div>
+            <h1>Fotografia ślubna i portretowa</h1>
+            <p>Naturalne chwile, autentyczne emocje</p>
+            <a href="#oferta" class="btn">Poznaj ofertę</a>
         </div>
     </header>
 
-    <section id="offer">
+    <section id="oferta">
         <div class="section-container">
             <h2 class="section-title">Oferta</h2>
-            <p class="section-subtitle">Każda sesja to opowieść, którą tworzymy razem</p>
+            <p class="section-subtitle">Sesje ślubne, portretowe i plenerowe</p>
             <div class="offer-grid">
                 <div class="offer-card">
-                    <div class="offer-icon">&#9825;</div>
                     <h3>Sesje ślubne</h3>
-                    <p>Od przygotowań po wesele — historię Waszej miłości opowiadaj kadrami pełnymi emocji i autentyczności.</p>
-                    <span class="offer-price">od 2 500 zł</span>
+                    <p>Reportaż z całego dnia Waszego wesela.</p>
+                    <span>od 2 500 zł</span>
                 </div>
                 <div class="offer-card">
-                    <div class="offer-icon">&#9733;</div>
                     <h3>Fotografia portretowa</h3>
-                    <p>Portrety, które wydobywają charakter. Sesje indywidualne, par lub rodzinne w plenerze lub studio.</p>
-                    <span class="offer-price">od 500 zł</span>
+                    <p>Portrety indywidualne i rodzinne.</p>
+                    <span>od 500 zł</span>
                 </div>
                 <div class="offer-card">
-                    <div class="offer-icon">&#9670;</div>
-                    <h3>Fotografia produktowa</h3>
-                    <p>Profesjonalne zdjęcia produktów do sklepów internetowych, katalogów i materiałów reklamowych.</p>
-                    <span class="offer-price">od 300 zł</span>
-                </div>
-                <div class="offer-card">
-                    <div class="offer-icon">&#9788;</div>
                     <h3>Sesje plenerowe</h3>
-                    <p>Naturalne światło, piękne krajobrazy i Wy — sesje w plenerze, które oddają Waszą atmosferę.</p>
-                    <span class="offer-price">od 800 zł</span>
+                    <p>Krajobrazy i natura.</p>
+                    <span>od 800 zł</span>
                 </div>
             </div>
         </div>
@@ -72,33 +55,16 @@
     <section id="portfolio">
         <div class="portfolio-slider">
             <div class="slider-track">
-                <div class="slide active" data-caption="Sesja ślubna — Kościół św. Trójcy">
-                    <img src="images/slide1.jpg" alt="Sesja ślubna">
-                </div>
-                <div class="slide" data-caption="Portret studyjny — naturalne światło">
-                    <img src="images/slide2.jpg" alt="Portret studyjny">
-                </div>
-                <div class="slide" data-caption="Sesja plenerowa — zachód słońca">
-                    <img src="images/slide3.jpg" alt="Sesja plenerowa">
-                </div>
-                <div class="slide" data-caption="Fotografia produktowa — minimalizm">
-                    <img src="images/slide4.jpg" alt="Fotografia produktowa">
-                </div>
-                <div class="slide" data-caption="Sesja rodzinna — wiosenny park">
-                    <img src="images/slide5.jpg" alt="Sesja rodzinna">
-                </div>
+                <div class="slide active"><img src="images/images (1).jpg" alt="Sesja ślubna"></div>
+                <div class="slide"><img src="images/images (2).jpg" alt="Portret studyjny"></div>
+                <div class="slide"><img src="images/images (3).jpg" alt="Sesja plenerowa"></div>
             </div>
             <button class="slider-btn slider-prev" aria-label="Poprzednie">&#10094;</button>
             <button class="slider-btn slider-next" aria-label="Następne">&#10095;</button>
-            <div class="slider-caption"></div>
-            <div class="slider-progress">
-                <div class="slider-progress-bar"></div>
-            </div>
-            <div class="slider-dots"></div>
         </div>
     </section>
 
-    <section id="contact">
+    <section id="kontakt">
         <div class="section-container">
             <h2 class="section-title">Kontakt</h2>
             <p class="section-subtitle">Masz pytanie? Napisz do mnie</p>
@@ -125,22 +91,11 @@
                             <textarea id="message" name="message" rows="6" required></textarea>
                             <span class="error-message"></span>
                         </div>
-                        <button type="submit" class="btn-primary">Wyślij wiadomość</button>
+                        <button type="submit" class="btn">Wyślij wiadomość</button>
                         <div id="form-success" class="form-success" style="display:none;">
-                            Dziękuję! Wiadomość została wysłana. Odpowiem najszybciej jak to możliwe.
+                            Dziękuję! Wiadomość została wysłana.
                         </div>
                     </form>
-                </div>
-                <div class="contact-map">
-                    <iframe
-                        src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d584.991487066166!2d18.7842!3d54.0920791!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x46fd61262e9ad5df%3A0x4aa2aed27d731a61!2sOddzia%C5%82%20PZU%20Tczew!5e0!3m2!1spl!2spl!4v1789540553563!5m2!1spl!2spl"
-                        width="100%"
-                        height="450"
-                        style="border:0;"
-                        allowfullscreen=""
-                        loading="lazy"
-                        referrerpolicy="strict-origin-when-cross-origin">
-                    </iframe>
                 </div>
             </div>
         </div>
@@ -149,16 +104,16 @@
     <footer id="footer">
         <div class="footer-container">
             <div class="footer-brand">
-                <a href="#hero" class="nav-logo">JK<span>Foto</span></a>
-                <p>Łapię chwile, które zostają na zawsze.</p>
+                <a href="#hero" class="nav-logo">Bartosz Słomski</a>
+                <p>Fotografia ślubna i portretowa</p>
             </div>
             <div class="footer-links">
                 <h4>Nawigacja</h4>
                 <ul>
                     <li><a href="#hero">Start</a></li>
-                    <li><a href="#offer">Oferta</a></li>
+                    <li><a href="#oferta">Oferta</a></li>
                     <li><a href="#portfolio">Portfolio</a></li>
-                    <li><a href="#contact">Kontakt</a></li>
+                    <li><a href="#kontakt">Kontakt</a></li>
                 </ul>
             </div>
             <div class="footer-social">
@@ -166,12 +121,11 @@
                 <ul>
                     <li><a href="#" target="_blank">Instagram</a></li>
                     <li><a href="#" target="_blank">Facebook</a></li>
-                    <li><a href="#" target="_blank">500px</a></li>
                 </ul>
             </div>
         </div>
         <div class="footer-bottom">
-            <p>&copy; 2026 JKFoto. Wszystkie prawa zastrzeżone.</p>
+            <p>&copy; 2026 Bartosz Słomski. Wszystkie prawa zastrzeżone.</p>
         </div>
     </footer>
 
