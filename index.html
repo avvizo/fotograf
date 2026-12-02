@@ -1,18 +1,20 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="pl">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Bartosz Słomski - Fotografia</title>
+    <title>Bartosz Slomski - Fotografia</title>
+    <meta name="description" content="Fotografia slubna, portretowa i plenerowa. Naturalne swiatlo, prawdziwe emocje i kadry, do ktorych wraca sie latami.">
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
     <nav id="navbar">
         <div class="nav-container">
-            <a href="#hero" class="nav-logo">Bartosz Słomski</a>
+            <a href="#hero" class="nav-logo">Bartosz Slomski</a>
             <ul class="nav-links">
-                <li><a href="#hero">Start</a></li>
+                <li class="nav-home"><a href="#hero">Start</a></li>
+                <li class="nav-optional"><a href="#o-mnie">O mnie</a></li>
                 <li><a href="#oferta">Oferta</a></li>
                 <li><a href="#portfolio">Portfolio</a></li>
                 <li><a href="#kontakt">Kontakt</a></li>
@@ -21,58 +23,125 @@
     </nav>
 
     <header id="hero">
+        <div class="hero-bg" style="background-image: url('images/hero/hero-wedding.jpg');" aria-hidden="true"></div>
+        <div class="hero-overlay" aria-hidden="true"></div>
+
         <div class="hero-content">
-            <h1>Fotografia ślubna i portretowa</h1>
-            <p>Naturalne chwile, autentyczne emocje</p>
-            <a href="#oferta" class="btn">Poznaj ofertę</a>
+            <p class="hero-eyebrow">Fotografia slubna &middot; portretowa &middot; plenerowa</p>
+            <h1>Zatrzymuje chwile,<br>ktore trwaja dluzej</h1>
+            <p class="hero-subtitle">Naturalne swiatlo, prawdziwe emocje i kadry, do ktorych wraca sie latami.</p>
+            <div class="hero-actions">
+                <a href="#portfolio" class="btn btn-light">Zobacz portfolio</a>
+                <a href="#kontakt" class="btn btn-ghost">Zapytaj o termin</a>
+            </div>
         </div>
+
+        <a href="#oferta" class="hero-scroll" aria-label="Przewin w dol"><span></span></a>
     </header>
+
+    <section id="o-mnie">
+        <div class="section-container about-grid">
+            <div class="about-image">
+                <img src="images/hero/about-photographer.jpg" alt="Bartosz Slomski z aparatem w plenerze" loading="lazy">
+            </div>
+            <div class="about-text">
+                <span class="eyebrow">O mnie</span>
+                <h2 class="section-title section-title-left">Czesc, jestem Bartosz</h2>
+                <p>Od ponad dekady fotografuje ludzi - najczesciej w najwazniejszych momentach ich zycia. Nie lubie sztywnego pozowania: wole byc obok, obserwowac i lapac to, co dzieje sie naprawde.</p>
+                <p>Pracuje w naturalnym swietle, a moje zdjecia to mieszanka reportazu i delikatnego portretu. Po sesji zostaja Wam nie tylko kadry, ale tez wspomnienie dobrego dnia.</p>
+            </div>
+        </div>
+    </section>
 
     <section id="oferta">
         <div class="section-container">
-            <h2 class="section-title">Oferta</h2>
-            <p class="section-subtitle">Sesje ślubne, portretowe i plenerowe</p>
+            <span class="eyebrow eyebrow-center">Oferta</span>
+            <h2 class="section-title">Co moge dla Was zrobic</h2>
+            <p class="section-subtitle">Sesje slubne, portretowe i plenerowe - dopasowane do Waszej historii</p>
             <div class="offer-grid">
-                <div class="offer-card">
-                    <h3>Sesje ślubne</h3>
-                    <p>Reportaż z całego dnia Waszego wesela.</p>
-                    <span>od 2 500 zł</span>
-                </div>
-                <div class="offer-card">
+                <article class="offer-card">
+                    <span class="offer-number">01</span>
+                    <h3>Sesje slubne</h3>
+                    <p>Reportaz z calego dnia Waszego wesela - od przygotowan po pierwszy taniec.</p>
+                    <span class="offer-price">od 2 500 zl</span>
+                </article>
+                <article class="offer-card">
+                    <span class="offer-tag">Najczesciej wybierane</span>
+                    <span class="offer-number">02</span>
                     <h3>Fotografia portretowa</h3>
-                    <p>Portrety indywidualne i rodzinne.</p>
-                    <span>od 500 zł</span>
-                </div>
-                <div class="offer-card">
+                    <p>Portrety indywidualne, rodzinne i wizerunkowe w studiu lub w plenerze.</p>
+                    <span class="offer-price">od 500 zl</span>
+                </article>
+                <article class="offer-card">
+                    <span class="offer-number">03</span>
                     <h3>Sesje plenerowe</h3>
-                    <p>Krajobrazy i natura.</p>
-                    <span>od 800 zł</span>
-                </div>
+                    <p>Zlota godzina, las, laka albo miasto - kadry w otoczeniu natury.</p>
+                    <span class="offer-price">od 800 zl</span>
+                </article>
             </div>
         </div>
     </section>
 
     <section id="portfolio">
+        <div class="section-heading">
+            <span class="eyebrow eyebrow-center">Portfolio</span>
+            <h2 class="section-title">Wybrane kadry</h2>
+        </div>
         <div class="portfolio-slider">
             <div class="slider-track">
-                <div class="slide active"><img src="images/images (1).jpg" alt="Sesja ślubna"></div>
-                <div class="slide"><img src="images/images (2).jpg" alt="Portret studyjny"></div>
-                <div class="slide"><img src="images/images (3).jpg" alt="Sesja plenerowa"></div>
+                <div class="slide active">
+                    <img src="images/hero/gallery-2.jpg" alt="Dlonie mlodej pary z bukietem" loading="lazy">
+                </div>
+                <div class="slide">
+                    <img src="images/hero/gallery-3.jpg" alt="Para mloda na jesiennej lace" loading="lazy">
+                </div>
+                <div class="slide">
+                    <img src="images/hero/gallery-1.jpg" alt="Portret kobiety na zoltym tle" loading="lazy">
+                </div>
+                <div class="slide">
+                    <img src="images/hero/gallery-4.jpg" alt="Portret rosesmianej kobiety" loading="lazy">
+                </div>
+                <div class="slide">
+                    <img src="images/hero/gallery-5.jpg" alt="Rodzina na spacerze" loading="lazy">
+                </div>
             </div>
+            <div class="slider-dots"></div>
             <button class="slider-btn slider-prev" aria-label="Poprzednie">&#10094;</button>
-            <button class="slider-btn slider-next" aria-label="Następne">&#10095;</button>
+            <button class="slider-btn slider-next" aria-label="Nastepne">&#10095;</button>
+            <div class="slider-progress"><div class="slider-progress-bar"></div></div>
         </div>
     </section>
 
     <section id="kontakt">
         <div class="section-container">
-            <h2 class="section-title">Kontakt</h2>
-            <p class="section-subtitle">Masz pytanie? Napisz do mnie</p>
             <div class="contact-grid">
+                <div class="contact-info">
+                    <span class="eyebrow">Kontakt</span>
+                    <h2 class="section-title section-title-left">Porozmawiajmy o Waszej historii</h2>
+                    <p>Napiszcie kilka slow o planowanym terminie i miejscu. Odpowiadam zwykle w ciagu 24 godzin - z propozycja terminu i szczegolami wspolpracy.</p>
+                    <ul class="contact-list">
+                        <li>
+                            <span>E-mail</span>
+                            <a href="mailto:kontakt@slomski.pl">kontakt@slomski.pl</a>
+                        </li>
+                        <li>
+                            <span>Telefon</span>
+                            <a href="tel:+48600123456">+48 600 123 456</a>
+                        </li>
+                        <li>
+                            <span>Lokalizacja</span>
+                            <p>Warszawa i okolice &middot; sesje w calej Polsce</p>
+                        </li>
+                        <li>
+                            <span>Instagram</span>
+                            <a href="#" target="_blank" rel="noopener">@bartosz.slomski</a>
+                        </li>
+                    </ul>
+                </div>
                 <div class="contact-form-wrapper">
                     <form id="contact-form" novalidate>
                         <div class="form-group">
-                            <label for="name">Imię i nazwisko *</label>
+                            <label for="name">Imie i nazwisko *</label>
                             <input type="text" id="name" name="name" required>
                             <span class="error-message"></span>
                         </div>
@@ -87,16 +156,20 @@
                             <span class="error-message"></span>
                         </div>
                         <div class="form-group">
-                            <label for="message">Wiadomość *</label>
+                            <label for="message">Wiadomosc *</label>
                             <textarea id="message" name="message" rows="6" required></textarea>
                             <span class="error-message"></span>
                         </div>
-                        <button type="submit" class="btn">Wyślij wiadomość</button>
+                        <button type="submit" class="btn">Wyslij wiadomosc</button>
                         <div id="form-success" class="form-success" style="display:none;">
-                            Dziękuję! Wiadomość została wysłana.
+                            Dziekuje! Wiadomosc zostala wyslana.
                         </div>
                     </form>
                 </div>
+            </div>
+
+            <div class="contact-map">
+                <iframe src="https://www.google.com/maps/embed?pb=!4v1796196621409!6m8!1m7!1sa7V1awMhAiVtqM6aORlyzw!2m2!1d53.9299431783494!2d18.69438313469697!3f270.0698481471974!4f0!5f0.7820865974627469" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
             </div>
         </div>
     </section>
@@ -104,13 +177,14 @@
     <footer id="footer">
         <div class="footer-container">
             <div class="footer-brand">
-                <a href="#hero" class="nav-logo">Bartosz Słomski</a>
-                <p>Fotografia ślubna i portretowa</p>
+                <a href="#hero" class="nav-logo">Bartosz Slomski</a>
+                <p>Fotografia slubna i portretowa.<br>Naturalne swiatlo, prawdziwe emocje.</p>
             </div>
             <div class="footer-links">
                 <h4>Nawigacja</h4>
                 <ul>
                     <li><a href="#hero">Start</a></li>
+                    <li><a href="#o-mnie">O mnie</a></li>
                     <li><a href="#oferta">Oferta</a></li>
                     <li><a href="#portfolio">Portfolio</a></li>
                     <li><a href="#kontakt">Kontakt</a></li>
@@ -119,13 +193,13 @@
             <div class="footer-social">
                 <h4>Social Media</h4>
                 <ul>
-                    <li><a href="#" target="_blank">Instagram</a></li>
-                    <li><a href="#" target="_blank">Facebook</a></li>
+                    <li><a href="#" target="_blank" rel="noopener">Instagram</a></li>
+                    <li><a href="#" target="_blank" rel="noopener">Facebook</a></li>
                 </ul>
             </div>
         </div>
         <div class="footer-bottom">
-            <p>&copy; 2026 Bartosz Słomski. Wszystkie prawa zastrzeżone.</p>
+            <p>&copy; 2026 Bartosz Slomski. Wszystkie prawa zastrzezone.</p>
         </div>
     </footer>
 
